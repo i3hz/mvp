@@ -1,0 +1,212 @@
+[
+  {
+    "t": 45.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.3
+  },
+  {
+    "t": 45.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.299
+  },
+  {
+    "t": 46.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.298
+  },
+  {
+    "t": 46.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.298
+  },
+  {
+    "t": 47.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.294
+  },
+  {
+    "t": 47.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.294
+  },
+  {
+    "t": 48.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.296
+  },
+  {
+    "t": 48.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.3
+  },
+  {
+    "t": 49.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.299
+  },
+  {
+    "t": 49.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.299
+  },
+  {
+    "t": 50.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.299
+  },
+  {
+    "t": 50.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.3
+  },
+  {
+    "t": 51.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.1,
+    "value": 0.304
+  },
+  {
+    "t": 51.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.2,
+    "value": 0.304
+  },
+  {
+    "t": 52.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.1,
+    "value": 0.303
+  },
+  {
+    "t": 52.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.299
+  },
+  {
+    "t": 53.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.298
+  },
+  {
+    "t": 53.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.298
+  },
+  {
+    "t": 54.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.9,
+    "value": 0.299
+  },
+  {
+    "t": 54.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.295
+  },
+  {
+    "t": 55.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.295
+  },
+  {
+    "t": 55.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.294
+  },
+  {
+    "t": 56.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.7,
+    "value": 0.293
+  },
+  {
+    "t": 56.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.7,
+    "value": 0.292
+  },
+  {
+    "t": 57.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.7,
+    "value": 0.292
+  },
+  {
+    "t": 57.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.7,
+    "value": 0.293
+  },
+  {
+    "t": 58.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.294
+  },
+  {
+    "t": 58.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 11.8,
+    "value": 0.294
+  },
+  {
+    "t": 59.0,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.0,
+    "value": 0.299
+  },
+  {
+    "t": 59.5,
+    "service": "tyre_pressure_monitor",
+    "signal": "tyre_rr",
+    "health": 12.1,
+    "value": 0.302
+  }
+]

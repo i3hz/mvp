@@ -1,0 +1,64 @@
+{
+  "feature_name": "Vehicle Health & Diagnostics",
+  "feature_id": "vehicle_health_diagnostics",
+  "description": "Tracks vehicle health and diagnostics",
+  "telemetry": [
+    {
+      "signal_name": "Vehicle.Battery.StateOfCharge",
+      "unit": "%",
+      "frequency_hz": 1.0,
+      "threshold_low": 20.0,
+      "threshold_high": 100.0
+    },
+    {
+      "signal_name": "Vehicle.Tyre.Pressure",
+      "unit": "psi",
+      "frequency_hz": 1.0,
+      "threshold_low": 30.0,
+      "threshold_high": 50.0
+    }
+  ],
+  "services": [
+    {
+      "service_name": "battery_monitor",
+      "description": "Monitors battery SoC and detects degradation",
+      "language": "python",
+      "consumes": [
+        "vehicle/battery/soc"
+      ],
+      "produces": [
+        "vehicle/alerts/battery"
+      ],
+      "health_score_formula": "max(0, min(100, value))"
+    },
+    {
+      "service_name": "tyre_pressure_monitor",
+      "description": "Monitors tyre pressure and detects anomalies",
+      "language": "python",
+      "consumes": [
+        "vehicle/tyre"
+      ],
+      "produces": [
+        "vehicle/alerts/tyre"
+      ],
+      "health_score_formula": "max(0, min(100, 100 - abs(value - 40)))"
+    }
+  ],
+  "alert_rules": [
+    {
+      "condition": "soc < 20",
+      "severity": "critical",
+      "message": "Low battery"
+    },
+    {
+      "condition": "tyre_pressure < 30",
+      "severity": "warning",
+      "message": "Low tyre pressure"
+    }
+  ],
+  "acceptance_criteria": [
+    "Battery SoC trend analysis service is running",
+    "Tyre pressure anomaly detection service is running",
+    "Alerts are sent via MQTT topics"
+  ]
+}

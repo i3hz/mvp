@@ -1,0 +1,7 @@
+Flask
+langchain-groq
+langgraph
+langchain-core
+pydantic
+pytest
+dotenv

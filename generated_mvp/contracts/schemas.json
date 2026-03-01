@@ -1,0 +1,44 @@
+[
+  {
+    "name": "BatterySoC",
+    "type": "record",
+    "fields": [
+      {
+        "name": "value",
+        "type": "double"
+      },
+      {
+        "name": "timestamp",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "name": "TyrePressure",
+    "type": "record",
+    "fields": [
+      {
+        "name": "value",
+        "type": "double"
+      },
+      {
+        "name": "timestamp",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "name": "Alert",
+    "type": "record",
+    "fields": [
+      {
+        "name": "message",
+        "type": "string"
+      },
+      {
+        "name": "severity",
+        "type": "string"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "requirements",
+    "detail": "Vehicle Health & Diagnostics: 2 signals, 2 services",
+    "ts": "2026-03-01T08:45:53.031670+00:00"
+  },
+  {
+    "stage": "contracts",
+    "detail": "3 schemas",
+    "ts": "2026-03-01T08:45:54.411198+00:00"
+  },
+  {
+    "stage": "codegen/battery_monitor/iter1",
+    "detail": "627 chars, type=battery",
+    "ts": "2026-03-01T08:45:54.908695+00:00"
+  },
+  {
+    "stage": "codegen/tyre_pressure_monitor/iter1",
+    "detail": "805 chars, type=tyre",
+    "ts": "2026-03-01T08:45:55.550493+00:00"
+  }
+]

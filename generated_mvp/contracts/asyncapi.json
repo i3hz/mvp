@@ -1,0 +1,73 @@
+{
+  "asyncapi": "3.0.0",
+  "info": {
+    "title": "Vehicle Health & Diagnostics",
+    "version": "1.0.0"
+  },
+  "channels": {
+    "vehicle/battery/soc": {
+      "description": "Battery State of Charge",
+      "message": {
+        "payload": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "timestamp": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "vehicle/tyre": {
+      "description": "Tyre Pressure",
+      "message": {
+        "payload": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "timestamp": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "vehicle/alerts/battery": {
+      "description": "Battery Alerts",
+      "message": {
+        "payload": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string"
+            },
+            "severity": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "vehicle/alerts/tyre": {
+      "description": "Tyre Alerts",
+      "message": {
+        "payload": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string"
+            },
+            "severity": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

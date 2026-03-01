@@ -1,0 +1,35 @@
+{
+  "stage_times": {
+    "requirements": 1.2,
+    "contracts": 1.4,
+    "codegen": 1.1,
+    "testgen": 2.2,
+    "tests": 1.8,
+    "simulation": 0.0
+  },
+  "codegen_iterations": 1,
+  "codegen_feedback": [],
+  "test_results": {
+    "passed": 12,
+    "failed": 0,
+    "errors": [],
+    "details": [
+      {
+        "service": "battery_monitor",
+        "rc": 0
+      },
+      {
+        "service": "tyre_pressure_monitor",
+        "rc": 0
+      }
+    ]
+  },
+  "sim_results": {
+    "battery_detected": false,
+    "tyre_detected": true,
+    "total_alerts": 30,
+    "alert_signals": [
+      "tyre_rr"
+    ]
+  }
+}
